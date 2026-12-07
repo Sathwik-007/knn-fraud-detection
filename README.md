@@ -59,7 +59,7 @@ Black-box models are unacceptable in financial compliance.
 ├── Dockerfile                   # Container instructions for Render
 ├── re_train.py                  # Template for re-training model and deploying with new transactions
 └── requirements.txt             # Python dependencies
-
+```
 ---
 
 ## 🚀 Running the Project Locally
@@ -79,7 +79,7 @@ uvicorn api.main:app --host 0.0.0.0 --port 7860 --reload
 
 ```
 
-*The API will be live at `http://localhost:7860/docs*`
+*The API will be live at `http://localhost:7860/docs`*
 
 ### 2. Start the Dashboard (Frontend)
 
@@ -94,7 +94,7 @@ npm run dev
 
 ```
 
-*The UI will be live at `http://localhost:5173/*`
+*The UI will be live at `http://localhost:5173/`*
 
 ---
 
